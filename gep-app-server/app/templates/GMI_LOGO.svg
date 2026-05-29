@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background with gradient -->
+  <defs>
+    <linearGradient id="gmiBgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#166534;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#16a34a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#22c55e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="gmiInitialsGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#22c55e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4ade80;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer Circle (Main Background) -->
+  <circle cx="200" cy="200" r="198" fill="url(#gmiBgGradient)" stroke="#86efac" stroke-width="4"/>
+  
+  <!-- Decorative Ring -->
+  <circle cx="200" cy="200" r="185" fill="none" stroke="white" stroke-width="2" opacity="0.3"/>
+  
+  <!-- Top Label "STUDENT PARTNER" -->
+  <rect x="75" y="50" width="250" height="40" rx="20" fill="#4ade80" opacity="0.9"/>
+  <text x="200" y="77" 
+        font-family="Arial, Helvetica, sans-serif" 
+        font-size="20" 
+        font-weight="bold" 
+        fill="white" 
+        text-anchor="middle" 
+        dominant-baseline="middle">STUDENT PARTNER</text>
+  
+  <!-- Initials Circle -->
+  <circle cx="200" cy="180" r="75" fill="url(#gmiInitialsGradient)"/>
+  <circle cx="200" cy="180" r="70" fill="none" stroke="white" stroke-width="3" opacity="0.5"/>
+  
+  <!-- Initials Text - DYNAMIC -->
+  <text x="200" y="190" 
+        font-family="Arial, Helvetica, sans-serif" 
+        font-size="56" 
+        font-weight="bold" 
+        fill="white" 
+        text-anchor="middle" 
+        dominant-baseline="middle">{{INITIALS}}</text>
+  
+  <!-- GEP ID Background -->
+  <rect x="70" y="290" width="260" height="60" rx="30" fill="#4ade80"/>
+  
+  <!-- GEP ID Text - DYNAMIC -->
+  <text x="200" y="323" 
+        font-family="Arial, Helvetica, sans-serif" 
+        font-size="28" 
+        font-weight="bold" 
+        fill="white" 
+        text-anchor="middle" 
+        dominant-baseline="middle">{{GEP_ID}}</text>
+  
+  <!-- Bottom Decorative Element -->
+  <path d="M 150 360 Q 200 370 250 360" fill="none" stroke="white" stroke-width="2" opacity="0.4"/>
+  
+  <!-- Education Icon (Simple Book) -->
+  <g opacity="0.2">
+    <rect x="180" y="360" width="40" height="30" fill="white" rx="3"/>
+    <line x1="200" y1="360" x2="200" y2="390" stroke="white" stroke-width="2"/>
+  </g>
+</svg>

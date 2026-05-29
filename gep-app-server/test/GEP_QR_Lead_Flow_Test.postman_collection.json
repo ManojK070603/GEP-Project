@@ -1,0 +1,67 @@
+{
+  "info": {
+    "_postman_id": "aigle-gep-lead-test-2026",
+    "name": "GEP QR Lead Flow Test",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Test the GEP QR lead flow: resolve token, submit lead, get context."
+  },
+  "item": [
+    {
+      "name": "Resolve QR Token",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/resolve-gep?t={{qr_token}}",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "resolve-gep"],
+          "query": [
+            {"key": "t", "value": "{{qr_token}}"}
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Submit GEP Lead",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"}
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Raj Kumar\",\n  \"mobile\": \"9876543210\",\n  \"email\": \"raj@example.com\",\n  \"gep_details\": {\n    \"current_occupation\": \"Software Engineer\",\n    \"city\": \"Bangalore\",\n    \"highest_qualification\": \"B.Tech\",\n    \"daily_time_dedication\": 3\n  }\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/submit-gep-lead",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "submit-gep-lead"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get GEP Context",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/gep-context",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "gep-context"]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {"key": "qr_token", "value": "if_iTNymU6AASnn-1JdvTJWYLAHrRRVNaPoVPlXd9IY"}
+  ]
+}

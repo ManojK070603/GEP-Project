@@ -1,0 +1,46 @@
+name: gep_partner_app
+description: Global Education Partner (GEP) frontend-only Flutter app
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/videos/intro.mp4
+    - assets/onboarding/
+    - assets/offers/
+
+  fonts:
+    - family: Playwrite
+      fonts:
+        - asset: assets/fonts/PlaywriteNewZealandBasic.ttf
+
+dependencies:
+  flutter:
+    sdk: flutter
+  video_player: ^2.5.1
+  shared_preferences: ^2.0.15
+  file_picker: ^10.3.10
+  fl_chart: ^0.68.0
+  dio: ^5.4.0
+  flutter_secure_storage: ^9.0.0
+  http: ^1.2.0
+  smooth_page_indicator: ^1.1.0
+  flutter_animate: ^4.5.0
+  shimmer: ^3.0.0
+  intl: ^0.19.0
+  image_picker: ^1.0.7
+  app_links: ^6.0.0
+  pin_code_fields: ^8.0.1
+  url_launcher: ^6.3.2
+  flutter_image_compress: ^2.4.0
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.2

@@ -1,0 +1,67 @@
+{
+  "info": {
+    "_postman_id": "aigle-gep-student-lead-test-2026",
+    "name": "GEP QR Student Lead Flow Test",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Test the GEP QR student lead flow: resolve token, submit student lead, get context."
+  },
+  "item": [
+    {
+      "name": "Resolve QR Token",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/resolve-gep?t={{qr_token}}",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "resolve-gep"],
+          "query": [
+            {"key": "t", "value": "{{qr_token}}"}
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Submit Student Lead",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"}
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Priya Singh\",\n  \"mobile\": \"9876543211\",\n  \"email\": \"priya@example.com\",\n  \"student_details\": {\n    \"country_interested\": \"USA\",\n    \"level_of_study\": \"Masters\",\n    \"current_cgpa\": 3.8,\n    \"college_name\": \"IIT Delhi\"\n  }\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/submit-student-lead",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "submit-student-lead"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get GEP Context",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/gep-context",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "gep-context"]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {"key": "qr_token", "value": "if_iTNymU6AASnn-1JdvTJWYLAHrRRVNaPoVPlXd9IY"}
+  ]
+}
